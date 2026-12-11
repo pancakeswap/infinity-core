@@ -18,7 +18,7 @@ interface ICLPoolManagerWithPauseOwnable is ICLPoolManager {
 /**
  * @dev This contract is the owner of the CLPoolManager contract
  *
- * A seperate owner contract is used to handle some functionality so as to reduce the contract size
+ * A separate owner contract is used to handle some functionality so as to reduce the contract size
  * of PoolManager. This allow a higher optimizer run, reducing the gas cost for other poolManager functions.
  */
 contract CLPoolManagerOwner is IPoolManagerOwner, PoolManagerOwnable2Step, PausableRole {
